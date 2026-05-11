@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <style>
         .img{
@@ -12,45 +13,41 @@
             background-size: cover;
             background-position: center;
             height: 100vh;
-            image-rendering: auto;
         }
         .color{
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(10px); /* for Safari */
-
-            background: rgba(255, 255, 255, 0.001);
-            border-radius: 15px;
-            border: 1px solid rgba(255,255,255,0.3);
-
-            box-shadow: 0 8px 32px rgba(0,0,0,0.2);
-    
+            backdrop-filter: blur(1px);
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 30px;
+            border: 3px solid rgba(154, 11, 220, 0.5);
+            box-shadow: 0 8px 32px rgba(2, 185, 226, 0.5);
         }
-        .gradient-text {
-            font-family: sans-serif;
+        .gradient-text{
+            font-family: 'Poppins', sans-serif;
+            font-weight: 800;
+            font-size: 70px;
             background: linear-gradient(
-                270deg,
-                #ff6a00,
-                #ffcc00,
-                #00ffcc,
-                #0099ff,
-                #cc00ff
+                90deg,
+                #009dff 0%,
+                #7b2cff 20%,
+                #ff00c8 45%,
+                #ff5e62 65%,
+                #ffb300 85%,
+                #ffd600 100%
             );
-            background-size: 400% 400%;
+
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
-            animation: gradientMove 5s ease infinite;
-        }
 
-        @keyframes gradientMove {
-            0% { background-position: 0% }
-            50% { background-position: 100% }
-            100% { background-position: 0% }
+            background-clip: text;
+            color: transparent;
         }
+       
+        
     </style>
 </head>
 <body>
     <div class="img d-flex align-items-center justify-content-center">
-        <div class="m-auto px-4 py-2 rounded-3 color" style="width: 450px;">
+        <div class="m-auto px-4 py-2 color" style="width: 450px;">
         <h2 class="text-warning fw-bold text-center gradient-text">ADD NEW</h2>
         <form action="">
             <div class="mb-3">
